@@ -6,6 +6,8 @@ Crypto Mining: cyberware that mines coins for the Crypto Exchange mod in Cyberpu
 
 **[Download v2.2](https://github.com/RetchERez/Cyberpunk-Crypto-Mining/releases/latest)** · [Nexus Mods page](https://www.nexusmods.com/cyberpunk2077/mods/28132) · [Legal notice](LEGAL.md)
 
+![Crypto Mining](images/screenshot-1.jpg)
+
 You need your own copy of Cyberpunk 2077. The game is not included.
 
 ---
